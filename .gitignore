@@ -91,4 +91,5 @@ CMakeLists.txt.user*
 # End of https://www.toptal.com/developers/gitignore/api/cmake,linux,qt
 build/
 
-./ATTRIBUTION
+./ATTRIBUTION*.bak
+*.bak*
