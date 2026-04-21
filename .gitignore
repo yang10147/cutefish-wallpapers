@@ -93,3 +93,4 @@ build/
 
 ./ATTRIBUTION*.bak
 *.bak*
+*.bak
